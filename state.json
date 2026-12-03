@@ -2,9 +2,9 @@
   "apps": {
     "nyotafund": {
       "date": "2026-12-03",
-      "count": 89,
-      "lastSentAt": 1796287526091,
-      "lastMessageId": "start_today"
+      "count": 90,
+      "lastSentAt": 1796288113342,
+      "lastMessageId": "loan_approval4"
     }
   }
 }
