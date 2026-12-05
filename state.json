@@ -2,9 +2,9 @@
   "apps": {
     "nyotafund": {
       "date": "2026-12-05",
-      "count": 121,
-      "lastSentAt": 1796478312767,
-      "lastMessageId": "reminder"
+      "count": 122,
+      "lastSentAt": 1796478613442,
+      "lastMessageId": "higher_credit2"
     }
   }
 }
