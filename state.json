@@ -2,9 +2,9 @@
   "apps": {
     "nyotafund": {
       "date": "2026-12-06",
-      "count": 100,
-      "lastSentAt": 1796552714895,
-      "lastMessageId": "flexible_repayment"
+      "count": 101,
+      "lastSentAt": 1796553015389,
+      "lastMessageId": "today"
     }
   }
 }
